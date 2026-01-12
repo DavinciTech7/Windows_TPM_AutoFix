@@ -3,7 +3,6 @@
 A PowerShell-based automated troubleshooting tool designed to detect, repair, and optimize Trusted Platform Module (TPM) functionality on Windows 10 and Windows 11 devices.  
 Supports Intune deployment, endpoint automation, and local execution.
 
----
 
 ##  Features
 
@@ -27,7 +26,7 @@ Supports Intune deployment, endpoint automation, and local execution.
 - Runs silently with clear output  
 - Requires no user interaction
 
----
+
 
 ##  Script Included
 
@@ -40,7 +39,7 @@ A full TPM repair automation tool that performs:
 4. Attestation activation  
 5. Detailed reporting during each step  
 
----
+
 
 ##  Usage
 
